@@ -1,0 +1,41 @@
+// .wp-block-shehabshan-fade-zoom-slider {
+//     // Basic block cleanup
+//     padding: 20px;
+//     box-sizing: border-box;
+
+//     .gallery-container {
+//         display: flex;
+//         flex-direction: column;
+//         align-items: center; // Keeps images centered if they are narrower than the block
+//         gap: 20px;           // Spacing between stacked images
+//     }
+
+//     .gallery-item {
+//         width: 100%;
+//         display: flex;
+//         justify-content: center;
+
+//         img {
+//             display: block;
+//             max-width: 100%; // Prevents huge images from breaking the container
+//             height: auto;    // Keeps original aspect ratio (shows the FULL image)
+//             object-fit: contain; 
+//             border-radius: 4px; // Optional: adds a slight rounded corner for a "better" look
+//         }
+//     }
+// }
+
+
+.wp-block-shehabshan-fade-zoom-slider {
+	border: 1px dotted #f00;
+	.slide {
+		opacity: 1;
+	}
+	.remove-fade-slider-img {
+		position: absolute;
+		bottom: 1em;
+		right: 1em;
+		background: rgba(244, 70, 70, 0.544);
+
+	}
+}
